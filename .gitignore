@@ -1,0 +1,108 @@
+# Build outputs
+build/
+install/
+log/
+*.pyc
+__pycache__/
+*.egg-info/
+
+# ROS
+.catkin_workspace
+devel/
+
+# Python
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Weights and models
+*.pt
+*.pth
+*.onnx
+*.pb
+
+# Data
+*.bag
+*.db
+*.db-shm
+*.db-wal
+uploads/
+output/
+outputs/
+*.pfm
+
+# Media
+*.mp4
+*.avi
+*.mov
+*.jpg
+*.jpeg
+*.png
+*.pgm
+!ros2_ws/src/indoor_nav_costmap/maps/*.pgm
+
+# Logs
+*.log
+
+# TF frames
+frames_*.gv
+frames_*.pdf
+
+# Temporary
+*.backup
+*.bak
+*.tmp
+.placeholder
+
+# Android
+*.apk
+*.aab
+*.dex
+.gradle/
+local.properties
+
+# MiDaS upstream sources and weights (third-party dependency; see README setup).
+# The 230MB MiDaS/mobile/android tree is upstream TFLite demo code, not our app.
+MiDaS/
+
+# Nav2 source
+nav2_src/
+
+# Reconstruction data (not the Android package namespace)
+/reconstruction/
+/reconstruction_data/
+dataset/
+datasets/
+
+# Miscellaneous
+.DS_Store
+android_model/
+images/
+fuse_midas_colmap.py
+
+# Freebuff app-internal state
+.freebuff/
+
+# Downloaded model weights / COLMAP vocab tree (see README setup)
+checkpoints/
+vocab_tree.bin
+
+# Generated reconstruction datasets & archived test data (regenerable via
+# scripts/fyp30_run_pipeline.sh <video>)
+realroom/runs/
+realroom/archive_*/
+*.ply
+
+# Live-bridge runtime uploads/outputs
+backend/uploads/
+backend/depth/output/
